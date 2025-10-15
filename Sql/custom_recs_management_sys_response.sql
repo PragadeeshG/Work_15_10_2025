@@ -1,0 +1,15 @@
+create table if not exists custom_recs_management_sys_response(
+custom_rms_id Integer not null,
+custom_rms_owner varchar(255) null,
+active_account char null,
+custom_rms_type_id Integer null,
+custom_rms_type varchar(255) null,
+custom_rms_status varchar(255) null,
+custom_rms_description Integer null,
+authorizer_count Integer null,
+auth_country varchar(255) null,
+auth_region_code Integer null,
+exceptions varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint custom_recs_management_sys_response_pk primary key(custom_rms_id));
